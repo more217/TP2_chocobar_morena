@@ -1,0 +1,46 @@
+    1  sudo fdisk -l
+    2  cd..
+    3  exit
+    4  sudo fdisk -l
+    5  sudo fdisk /dev/sdd
+    6  free
+    7  free -h
+    8  sudo mkswap /dev/sdd1
+    9  free -h
+   10  sudo swapon /dev/sdd1
+   11  free -h
+   12  swapon -s
+   13  cat /proc/swaps
+   14  sudo fdisk /dev/sdc
+   15  sudo wipefs -a /dev/sdc1
+   16  sudo pvcreate /dev/sdd2 /dev/sdd3 /dev/sdd5 /dev/sdd6 /dev/sdc1 /dev/sdc2
+   17  sudo pvs
+   18  sudo vgcreate vg_datos /dev/sdc1 /dev/sdd2
+   19  sudo vgs
+   20  sudo pvs
+   21  sudo vgcreate vg_wed /dev/sdc2
+   22  sudo pvs
+   23  sudo lvcreate -L 1G vg_wed -n lv_wed1
+   24  sudo lvcreate -L 512M vg_wed -n lv_wed2
+   25  sudo lvcreate -L 512M vg_wed -n lv_wed3
+   26  sudo lvs
+   27  sudo pvs
+   28  sudo fdisk -l
+   29  sudo mkfs.ext4 /dev/mapper/vg_wed-lv_wed1
+   30  sudo mkfs.ext4 /dev/mapper/vg_wed-lv_wed2
+   31  sudo mkfs.ext4 /dev/mapper/vg_wed-lv_wed3
+   32  sudo pvs
+   33  sudo vgs
+   34  sudo lvs
+   35  lsblk
+   36  free -h
+   37  swapon --show
+   38  git clone https://github.com/more217/TP2_chocobar_morena.git
+   39  cd TP2_chocobar_morena/
+   40  pwd
+   41  sudo pvs > pvs.txt
+   42  cat pvs.txt
+   43  sudo vgs > vgs.txt
+   44  sudo lvs > lvs.txt
+   45  cat lvs.txt
+   46  history > historial_lvm.txt

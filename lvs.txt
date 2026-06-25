@@ -1,0 +1,4 @@
+  LV      VG     Attr       LSize   Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert
+  lv_wed1 vg_wed -wi-a-----   1.00g                                                    
+  lv_wed2 vg_wed -wi-a----- 512.00m                                                    
+  lv_wed3 vg_wed -wi-a----- 512.00m                                                    
